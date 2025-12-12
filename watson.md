@@ -1,1 +1,1 @@
-vllm serve Qwen/Qwen2.5-1.5B-Instruct
+vllm serve Qwen/Qwen3-4B-Instruct-2507-FP8 --max-model-len 59856
